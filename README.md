@@ -7,7 +7,7 @@
 </div>
 <br/>
 <div align="center">
-<img src="https://skillicons.dev/icons?i=ts,js,java,php,py,html,css,nestjs,express,nodejs,prisma,postgres,mysql,redis,supabase,tailwind,bootstrap,docker,git&theme=dark" />
+<img src="https://skillicons.dev/icons?i=ts,js,java,php,py,html,css,svelte,tailwind,bootstrap,nestjs,express,nodejs,bun,prisma,postgres,mysql,redis,supabase,docker,git&theme=dark&perline=11" />
 </div>
 <br/>
 <div align="center">
